@@ -32,13 +32,13 @@ Para conhecer meus projetos, por favor acesse o site: https://caiocampos.github.
 **Repositórios em destaque hoje:**
 
 
-[Rust-Random-Stuff](https://github.com/caiocampos/Rust-Random-Stuff) - Rust
+[CaioCampos](https://github.com/caiocampos/CaioCampos)
 
-Projetos variados em Rust
+Página de perfil no github, montada por automação utilizando md-fuse: https://github.com/caiocampos/md-fuse
 <br><br>
-[web-games](https://github.com/cao-ancap/web-games) - HTML
+[rust-db-restapi](https://github.com/caiocampos/rust-db-restapi) - Rust
 
-Lista de jogos desenvolvidos por Cachorro Anarquista que podem ser testados em navegador
+Servidor rust simples com conexão ao PostgresSQL
 <br><br>
 [Restaurantes](https://github.com/caiocampos/Restaurantes) - Go
 
@@ -186,4 +186,4 @@ Agradecimentos especiais a:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) e
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261128104523)
+[comment]: # (version: 20261128202839)
