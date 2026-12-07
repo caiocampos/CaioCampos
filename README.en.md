@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[web-games](https://github.com/cao-ancap/web-games) - HTML
+[JS-Random-Stuff](https://github.com/caiocampos/JS-Random-Stuff) - TypeScript
 
-List of games developed by Anarchist Dog that can be tested in browser
+Miscellaneous projects in JavaScript, TypeScript and Google Apps Script
 <br><br>
-[shrtr](https://github.com/caiocampos/shrtr) - TypeScript
+[Restaurantes](https://github.com/caiocampos/Restaurantes) - Go
 
-Link shortener using React, NestJS (Express) and MongoDB (Mongoose)
+Software with login, administration of authorities and C.R.U.D. of entities, using Go, Gin Gonic and MongoDB. For page project go to: https://github.com/caiocampos/restaurantes-app
 <br><br>
-[node-server](https://github.com/caiocampos/node-server) - JavaScript
+[md-fuse](https://github.com/caiocampos/md-fuse) - Rust
 
-Simple node server using Express and MongoDB
+Rust program to mount markdown files for various languages. For Python version access: https://github.com/caiocampos/md-fuse-py
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261207003204)
+[comment]: # (version: 20261207102311)
