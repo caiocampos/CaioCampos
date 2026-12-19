@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[Rust-Random-Stuff](https://github.com/caiocampos/Rust-Random-Stuff) - Rust
+[Python-Random-Stuff](https://github.com/caiocampos/Python-Random-Stuff) - Python
 
-Miscellaneous projects in Rust
+Miscellaneous Python Projects
 <br><br>
 [snake](https://github.com/cao-ancap/snake) - TypeScript
 
 Snake: Look for food through your territory but avoid obstacles along the way. Game made in TypeScript
 <br><br>
-[web-games](https://github.com/cao-ancap/web-games) - HTML
+[md-fuse](https://github.com/caiocampos/md-fuse) - Rust
 
-List of games developed by Anarchist Dog that can be tested in browser
+Rust program to mount markdown files for several languages. For Python version access: https://github.com/caiocampos/md-fuse-py
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261219013049)
+[comment]: # (version: 20261219082256)
