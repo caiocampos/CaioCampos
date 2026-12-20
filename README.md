@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[web-games](https://github.com/cao-ancap/web-games) - HTML
+[CaioCampos](https://github.com/caiocampos/CaioCampos)
 
-List of games developed by Anarchist Dog that can be tested in browser
+Profile page on github, mounted by automation using md-fuse: https://github.com/caiocampos/md-fuse
 <br><br>
-[7backupper](https://github.com/caiocampos/7backupper) - Python
+[snake](https://github.com/cao-ancap/snake) - TypeScript
 
-Utility to automate creation of compressed backup files
+Snake: Look for food through your territory but avoid obstacles along the way. Game made in TypeScript
 <br><br>
-[Rust-Random-Stuff](https://github.com/caiocampos/Rust-Random-Stuff) - Rust
+[go.db.restapi](https://github.com/caiocampos/go.db.restapi) - Go
 
-Miscellaneous projects in Rust
+Go server using Fiber and Parsley, with MongoDB connection, and cache with Redis or Valkey
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261220201423)
+[comment]: # (version: 20261220234613)
