@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[CaioCampos](https://github.com/caiocampos/CaioCampos)
+[web-games](https://github.com/cao-ancap/web-games) - HTML
 
-Profile page on github, mounted by automation using md-fuse: https://github.com/caiocampos/md-fuse
+List of games developed by Anarchist Dog that can be tested in browser
 <br><br>
-[Restaurantes](https://github.com/caiocampos/Restaurantes) - Go
+[7backupper](https://github.com/caiocampos/7backupper) - Python
 
-Software with login, administration of authorities and C.R.U.D. of entities, using Go, Gin Gonic and MongoDB. For page project go to: https://github.com/caiocampos/restaurantes-app
+Utility to automate creation of compressed backup files
 <br><br>
-[blog-posts](https://github.com/caiocampos/blog-posts) - TypeScript
+[Rust-Random-Stuff](https://github.com/caiocampos/Rust-Random-Stuff) - Rust
 
-Post page using React, NestJS (Express) and MongoDB (Mongoose)
+Miscellaneous projects in Rust
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261220144431)
+[comment]: # (version: 20261220201423)
