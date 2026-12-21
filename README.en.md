@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[CaioCampos](https://github.com/caiocampos/CaioCampos)
+[7backupper](https://github.com/caiocampos/7backupper) - Python
 
-Profile page on github, mounted by automation using md-fuse: https://github.com/caiocampos/md-fuse
+Utility to automate creation of compressed backup files
 <br><br>
-[snake](https://github.com/cao-ancap/snake) - TypeScript
+[primes](https://github.com/caiocampos/primes) - Rust
 
-Snake: Look for food through your territory but avoid obstacles along the way. Game made in TypeScript
+WebAssembly Library (Wasm) created in Rust to perform several calculations related to prime numbers (page using Angular 22). npm package: https://www.npmjs.com/package/@caiocampos/primes
 <br><br>
-[go.db.restapi](https://github.com/caiocampos/go.db.restapi) - Go
+[Restaurantes](https://github.com/caiocampos/Restaurantes) - Go
 
-Go server using Fiber and Parsley, with MongoDB connection, and cache with Redis or Valkey
+Software with login, administration of authorities and C.R.U.D. of entities, using Go, Gin Gonic and MongoDB. For page project go to: https://github.com/caiocampos/restaurantes-app
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261220234613)
+[comment]: # (version: 20261221060429)
