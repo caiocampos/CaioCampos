@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[md-fuse-py](https://github.com/caiocampos/md-fuse-py) - Python
+[Zig-C-Random-Stuff](https://github.com/caiocampos/Zig-C-Random-Stuff) - C#
 
-Python program to mount markdown files for several languages. For the version in Rust access: https://github.com/caiocampos/md-fuse
-<br><br>
-[Random-Stuff](https://github.com/caiocampos/Random-Stuff) - Lua
-
-Various projects in Lua, Perl and other languages
+Miscellaneous projects in C, C++, C# and Zig
 <br><br>
 [web-games](https://github.com/cao-ancap/web-games) - HTML
 
 List of games developed by Anarchist Dog that can be tested in browser
+<br><br>
+[loan-app](https://github.com/caiocampos/loan-app) - TypeScript
+
+Application to register loan of objects or money using React Native (momentarily archived)
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261222075047)
+[comment]: # (version: 20261222160414)
