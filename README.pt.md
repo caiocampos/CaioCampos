@@ -32,17 +32,17 @@ Para conhecer meus projetos, por favor acesse o site: https://caiocampos.github.
 **Repositórios em destaque hoje:**
 
 
-[Zig-C-Random-Stuff](https://github.com/caiocampos/Zig-C-Random-Stuff) - C#
+[asteroids](https://github.com/cao-ancap/asteroids) - GDScript
 
-Projetos variados em C, C++, C# e Zig
+Asteroids: Viaje pela vastidão do espaço e desvie de uma chuva de asteroides mortais! Controle uma nave espacial e evite os perigos que se aproximam, cada segundo conta! Quanto mais tempo você sobreviver, maior será sua pontuação. Jogo feito em Godot 3
 <br><br>
-[web-games](https://github.com/cao-ancap/web-games) - HTML
+[cached-translation-middleware](https://github.com/caiocampos/cached-translation-middleware) - Go
 
-Lista de jogos desenvolvidos por Cachorro Anarquista que podem ser testados em navegador
+Middleware para o serviço de tradução da página de portfólio desenvolvido em Go com estratégia Cache-Aside e Background Refresh, utilizando Gin Gonic e Redis. Para o projeto da página acesse: https://github.com/caiocampos/caiocampos.github.io
 <br><br>
-[loan-app](https://github.com/caiocampos/loan-app) - TypeScript
+[Python-Random-Stuff](https://github.com/caiocampos/Python-Random-Stuff) - Python
 
-Aplicativo para registrar emprestimo de objetos ou dinheiro usando React Native (arquivado momentaneamente)
+Projetos variados em Python
 
 
 ---
@@ -186,4 +186,4 @@ Agradecimentos especiais a:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) e
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261222160414)
+[comment]: # (version: 20261222213757)
