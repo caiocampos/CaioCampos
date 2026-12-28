@@ -32,17 +32,17 @@ To know my projects, please visit the website: https://caiocampos.github.io
 **Featured repositories today:**
 
 
-[rust-db-restapi](https://github.com/caiocampos/rust-db-restapi) - Rust
+[Restaurantes](https://github.com/caiocampos/Restaurantes) - Go
 
-Simple rust server with PostgresSQL connection
+Software with login, authority management and C.R.U.D. of entities, using Go, Gin Gonic and MongoDB. For page project access: https://github.com/caiocampos/restaurantes-app
 <br><br>
-[Zig-C-Random-Stuff](https://github.com/caiocampos/Zig-C-Random-Stuff) - C#
+[blog-posts](https://github.com/caiocampos/blog-posts) - TypeScript
 
-Miscellaneous projects in C, C++, C# and Zig
+Post page using React, NestJS (Express) and MongoDB (Mongoose)
 <br><br>
-[POI-inc](https://github.com/caiocampos/POI-inc) - Kotlin
+[node-server](https://github.com/caiocampos/node-server) - JavaScript
 
-POI-inc, prototype Points of Interest Management Software using Kotlin, Spring and MongoDB
+Simple node server using Express and MongoDB
 
 
 ---
@@ -186,4 +186,4 @@ Special thanks to:
 [anuraghazra](https://github.com/anuraghazra/github-readme-stats) and
 [stats-organization](https://github.com/stats-organization/github-readme-stats-action)!
 
-[comment]: # (version: 20261228101122)
+[comment]: # (version: 20261228210017)
